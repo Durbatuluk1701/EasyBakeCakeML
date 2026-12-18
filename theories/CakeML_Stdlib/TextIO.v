@@ -16,6 +16,15 @@ Module TextIO.
   Definition print_err (s : string) : unit. Admitted.
   Extract Inlined Constant print_err => "TextIO.print_err".
 
+  Definition stdIn : instream. Admitted.
+  Extract Inlined Constant stdIn => "TextIO.stdIn".
+
+  Definition stdOut : outstream. Admitted.
+  Extract Inlined Constant stdOut => "TextIO.stdOut".
+
+  Definition stdErr : outstream. Admitted.
+  Extract Inlined Constant stdErr => "TextIO.stdErr".
+
   Definition openIn (s : string) : instream. Admitted.
   Extract Inlined Constant openIn => "TextIO.openIn".
 
